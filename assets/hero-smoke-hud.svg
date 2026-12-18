@@ -143,7 +143,7 @@
       100% { transform: translate(54px, -56px) scale(0.15); opacity: 0; }
     }
 
-    /* Tactical Reticle, Laser Scan, Oscilloscope & Cursor */
+    /* Tactical Reticle, Laser Scan, Oscilloscope and Cursor */
     @keyframes reticleSpin {
       from { transform: rotate(0deg); }
       to   { transform: rotate(360deg); }
