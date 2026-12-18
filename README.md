@@ -1,100 +1,77 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=220&section=header&text=Drago%20Samuel&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
-</p>
+# Drago Samuel Jared
 
-<h2 align="center">Hi 👋, I'm Drago Samuel Jared</h2>
+**Frontend Developer & UI/UX Designer**  
+Designing and engineering clean, responsive, user-focused web experiences.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Frontend+Developer;UI%2FUX+Designer;Creative+Thinker;React+Developer;Always+Learning+New+Tech" />
-</p>
-
-<p align="center">
-  <b style="color:#38bdf8;">Building Modern Digital Experiences</b>
-</p>
-
-<p align="center">
-  💻 Software Developer | 🎨 UI/UX Designer | 🚀 Tech Enthusiast
-</p>
+[![Email](https://img.shields.io/badge/Email-0284C7?style=flat-square&logo=gmail&logoColor=white)](mailto:dragosamueljared@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/Drago-cod)
+<!-- Add your live links below and uncomment when ready:
+[![Portfolio](https://img.shields.io/badge/Portfolio-1E293B?style=flat-square)](https://your-portfolio-url.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E293B?style=flat-square)](https://linkedin.com/in/your-username)
+-->
 
 ---
 
-## 🚀 About Me
-- 💡 Passionate Frontend Developer & Creative Designer  
-- 🎯 Specialized in UI/UX & Responsive Design  
-- ⚡ Focused on building modern, user-friendly interfaces  
-- 📚 Exploring advanced frameworks & animations  
+## About
+
+I work at the intersection of interface design and frontend engineering, turning concepts into responsive, accessible web applications. My focus is on clear visual hierarchy, maintainable component architecture, and cohesive user journeys, from wireframes and brand visuals in Figma to production code in React and modern JavaScript.
+
+- **UI/UX & Product Design** — Interface architecture, responsive layouts, visual identity, and design-to-code handoff.
+- **Frontend Engineering** — Component-driven interfaces built with React, JavaScript, HTML5, and CSS3.
+- **Web Applications** — End-to-end portals and interactive digital products built for clarity and everyday usability.
 
 ---
 
-## 🛠️ Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,github,figma,vscode,photoshop,illustrator,python" />
-</p>
+## Selected Projects
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Affinity-222?style=for-the-badge&logo=affinity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-</p>
+| Project | Overview | Stack | Link |
+| :--- | :--- | :--- | :--- |
+| **Campus Event Hub** | Full-stack web platform serving as a centralized hub for university academic, cultural, and student-life events. | `EJS` `JavaScript` `CSS` | [Repository →](https://github.com/Drago-cod/Campus-Event-Hub) |
+| **Restaurant Web App** | Final-year web application focused on interactive restaurant browsing, menu presentation, and ordering workflows. | `JavaScript` `HTML5` `CSS3` | [Repository →](https://github.com/Drago-cod/Restuarant-webapp) |
+| **BU-ALU Portal** | Responsive community and networking web portal built to streamline student and alumni connections. | `HTML5` `CSS3` `JavaScript` | [Repository →](https://github.com/Drago-cod/BU-ALU-Portal) |
+| **Student Registration Portal** | Clean student onboarding and registration interface designed around form clarity and responsive layout structure. | `HTML5` `CSS3` | [Repository →](https://github.com/Drago-cod/Student-Registration-Portal) |
 
----
-
-## 🔥 What I Do
-- 🎨 Design clean and modern interfaces  
-- 💻 Build responsive web applications  
-- ⚡ Create smooth animations & user experiences  
-- 🚀 Turn ideas into interactive digital products  
+*Browse all public work and experiments in [my repositories](https://github.com/Drago-cod?tab=repositories).*
 
 ---
 
-## 🤝 Let’s Collaborate On
-- 🌐 Frontend Web Development  
-- 🎨 UI/UX Design & Branding  
-- 💡 Creative Web Experiences  
-- 🚀 Open Source Projects  
+## Skills & Toolkit
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Frontend** | `React` `HTML5` `CSS3` `Bootstrap` `EJS` |
+| **Languages** | `JavaScript` `Python` |
+| **UI/UX & Visual Design** | `Figma` `Affinity` `Adobe Photoshop` `Adobe Illustrator` `Canva` |
+| **Workflow** | `Git` `GitHub` `VS Code` |
 
 ---
 
-## 📫 Connect With Me
-<p align="center">
-  <a href="mailto:dragosamueljared@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://linkedin.com">
-    <img src="https://img.shields.io/badge/LinkedIn-2563eb?style=for-the-badge&logo=linkedin&logoColor=white"/>
+## GitHub Activity
+
+<p align="left">
+  <a href="https://github.com/Drago-cod">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Drago-cod&amp;show_icons=true&amp;bg_color=0d1117&amp;border_color=30363d&amp;border_radius=8&amp;title_color=e6edf3&amp;text_color=8b949e&amp;icon_color=38bdf8&amp;rank_icon=github" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Drago-cod&amp;show_icons=true&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;border_radius=8&amp;title_color=1f2328&amp;text_color=656d76&amp;icon_color=0284c7&amp;rank_icon=github" />
+      <img alt="Drago Samuel Jared's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Drago-cod&amp;show_icons=true&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;border_radius=8&amp;title_color=1f2328&amp;text_color=656d76&amp;icon_color=0284c7&amp;rank_icon=github" height="155" />
+    </picture>
   </a>
   <a href="https://github.com/Drago-cod">
-    <img src="https://img.shields.io/badge/GitHub-020617?style=for-the-badge&logo=github"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Drago-cod&amp;background=0d1117&amp;border=30363d&amp;border_radius=8&amp;ring=38bdf8&amp;fire=38bdf8&amp;currStreakNum=e6edf3&amp;sideNums=e6edf3&amp;currStreakLabel=38bdf8&amp;sideLabels=8b949e&amp;dates=8b949e&amp;stroke=30363d" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Drago-cod&amp;background=ffffff&amp;border=d0d7de&amp;border_radius=8&amp;ring=0284c7&amp;fire=0284c7&amp;currStreakNum=1f2328&amp;sideNums=1f2328&amp;currStreakLabel=0284c7&amp;sideLabels=656d76&amp;dates=656d76&amp;stroke=d0d7de" />
+      <img alt="Drago Samuel Jared's GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=Drago-cod&amp;background=ffffff&amp;border=d0d7de&amp;border_radius=8&amp;ring=0284c7&amp;fire=0284c7&amp;currStreakNum=1f2328&amp;sideNums=1f2328&amp;currStreakLabel=0284c7&amp;sideLabels=656d76&amp;dates=656d76&amp;stroke=d0d7de" height="155" />
+    </picture>
   </a>
-  <a href="https://instagram.com">
-    <img src="https://img.shields.io/badge/Instagram-0ea5e9?style=for-the-badge&logo=instagram"/>
-  </a>
 </p>
 
 ---
 
-## ⚡ Fun Facts
-- 🎧 I code with music in the background  
-- 🌙 I enjoy late-night coding  
-- 📈 Always learning new frontend trends  
+## Connect
 
----
+Available for frontend development roles, UI/UX design collaborations, freelance web projects, and open-source work.
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Drago-cod&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Drago-cod&theme=tokyonight" />
-</p>
-
----
-
-## 📈 Contribution Graph
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Drago-cod&theme=react-dark" />
-</p>
-
----
-
-⭐️ From [Drago Samuel](https://github.com/Drago-cod)
+- **Email:** [dragosamueljared@gmail.com](mailto:dragosamueljared@gmail.com)
+- **GitHub:** [github.com/Drago-cod](https://github.com/Drago-cod)
+<!-- - **Portfolio:** [your-portfolio-url.com](https://your-portfolio-url.com) -->
+<!-- - **LinkedIn:** [linkedin.com/in/your-username](https://linkedin.com/in/your-username) -->
