@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148" width="900" height="148" role="img" aria-labelledby="pipe-title">
+  <title id="pipe-title">Engineering Delivery Pipeline — Discover, Architect, Implement, Ship</title>
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050807" />
+      <stop offset="100%" stop-color="#0b130f" />
+    </linearGradient>
+    <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="1" />
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    @keyframes dashMove { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+    @keyframes nodeGlow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .conn { stroke-dasharray: 6 6; animation: dashMove 1.4s linear infinite; }
+    .n1 { animation: nodeGlow 3.2s ease-in-out 0s infinite; }
+    .n2 { animation: nodeGlow 3.2s ease-in-out 0.8s infinite; }
+    .n3 { animation: nodeGlow 3.2s ease-in-out 1.6s infinite; }
+    .n4 { animation: nodeGlow 3.2s ease-in-out 2.4s infinite; }
+    @media (prefers-reduced-motion: reduce) { .conn, .n1, .n2, .n3, .n4 { animation: none; } }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="2" y="2" width="896" height="144" rx="14" fill="url(#pBg)" stroke="#22c55e" stroke-opacity="0.28" stroke-width="1.2" />
+  <text x="22" y="24" class="mono" font-size="10" font-weight="700" fill="#4ade80" letter-spacing="1.4">// ENGINEERING DELIVERY PIPELINE</text>
+  <text x="878" y="24" text-anchor="end" class="mono" font-size="9.5" fill="#64756c" letter-spacing="1">CONCEPT → PRODUCTION</text>
+
+  <!-- Animated Connecting Lines + Arrows -->
+  <line class="conn" x1="210" y1="84" x2="238" y2="84" stroke="url(#flowLine)" stroke-width="2" />
+  <polygon points="235,79 242,84 235,89" fill="#4ade80" />
+  <line class="conn" x1="432" y1="84" x2="460" y2="84" stroke="url(#flowLine)" stroke-width="2" />
+  <polygon points="457,79 464,84 457,89" fill="#4ade80" />
+  <line class="conn" x1="654" y1="84" x2="682" y2="84" stroke="url(#flowLine)" stroke-width="2" />
+  <polygon points="679,79 686,84 679,89" fill="#4ade80" />
+
+  <!-- Stage 01 -->
+  <g transform="translate(20, 38)">
+    <rect x="0" y="0" width="190" height="92" rx="10" fill="#0b110e" stroke="#22c55e" stroke-opacity="0.3" stroke-width="1" />
+    <circle class="n1" cx="172" cy="18" r="4" fill="#4ade80" />
+    <text x="14" y="22" class="mono" font-size="10" font-weight="700" fill="#22c55e">STAGE 01</text>
+    <text x="14" y="45" class="sans" font-size="14" font-weight="700" fill="#f3f7f4">Discover &amp; Scope</text>
+    <text x="14" y="65" class="mono" font-size="9.5" fill="#98a89f">User needs, data models</text>
+    <text x="14" y="79" class="mono" font-size="9.5" fill="#98a89f">&amp; clear edge cases</text>
+  </g>
+
+  <!-- Stage 02 -->
+  <g transform="translate(242, 38)">
+    <rect x="0" y="0" width="190" height="92" rx="10" fill="#0b110e" stroke="#22c55e" stroke-opacity="0.3" stroke-width="1" />
+    <circle class="n2" cx="172" cy="18" r="4" fill="#4ade80" />
+    <text x="14" y="22" class="mono" font-size="10" font-weight="700" fill="#22c55e">STAGE 02</text>
+    <text x="14" y="45" class="sans" font-size="14" font-weight="700" fill="#f3f7f4">UI &amp; System Design</text>
+    <text x="14" y="65" class="mono" font-size="9.5" fill="#98a89f">Figma grids, API contracts</text>
+    <text x="14" y="79" class="mono" font-size="9.5" fill="#98a89f">&amp; schema architecture</text>
+  </g>
+
+  <!-- Stage 03 -->
+  <g transform="translate(464, 38)">
+    <rect x="0" y="0" width="190" height="92" rx="10" fill="#0b110e" stroke="#22c55e" stroke-opacity="0.3" stroke-width="1" />
+    <circle class="n3" cx="172" cy="18" r="4" fill="#4ade80" />
+    <text x="14" y="22" class="mono" font-size="10" font-weight="700" fill="#22c55e">STAGE 03</text>
+    <text x="14" y="45" class="sans" font-size="14" font-weight="700" fill="#f3f7f4">Clean Build</text>
+    <text x="14" y="65" class="mono" font-size="9.5" fill="#98a89f">Modular code, WCAG a11y</text>
+    <text x="14" y="79" class="mono" font-size="9.5" fill="#98a89f">&amp; crisp UI interactions</text>
+  </g>
+
+  <!-- Stage 04 -->
+  <g transform="translate(686, 38)">
+    <rect x="0" y="0" width="194" height="92" rx="10" fill="#0d1d14" stroke="#4ade80" stroke-opacity="0.55" stroke-width="1.2" />
+    <circle class="n4" cx="176" cy="18" r="4" fill="#e5a967" />
+    <text x="14" y="22" class="mono" font-size="10" font-weight="700" fill="#e5a967">STAGE 04</text>
+    <text x="14" y="45" class="sans" font-size="14" font-weight="700" fill="#f3f7f4">Optimize &amp; Ship</text>
+    <text x="14" y="65" class="mono" font-size="9.5" fill="#98a89f">WebP/PWA speed, tests</text>
+    <text x="14" y="79" class="mono" font-size="9.5" fill="#4ade80">● LIVE DEPLOYMENT</text>
+  </g>
+</svg>

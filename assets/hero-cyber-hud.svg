@@ -133,12 +133,12 @@
   <g>
     <text x="126" y="106" class="mono" font-size="11.5" font-weight="600" fill="#22c55e" letter-spacing="2.2">// PORTFOLIO &amp; ENGINEERING PROFILE</text>
     <text x="126" y="148" class="sans" font-size="36" font-weight="700" fill="#f3f7f4" letter-spacing="0.5">DRAGO SAMUEL JARED</text>
-    <text x="126" y="176" class="mono" font-size="13" font-weight="500" fill="#98a89f" letter-spacing="0.6">Software Engineer · Full-Stack Developer · UI/UX Designer</text>
+    <text x="126" y="176" class="mono" font-size="12.2" font-weight="500" fill="#98a89f" letter-spacing="0.4">Software Engineer · Full-Stack Developer · UI/UX Designer</text>
 
     <!-- Terminal Motto Pill -->
-    <rect x="126" y="194" width="420" height="32" rx="8" fill="#0b110e" stroke="#22c55e" stroke-opacity="0.28" stroke-width="1" />
-    <text x="142" y="214" class="mono" font-size="12.5" font-weight="600" fill="#4ade80">&gt; I don&apos;t just code. I engineer trust.</text>
-    <rect class="cursor-blink" x="454" y="203" width="7" height="14" rx="1.5" fill="#22c55e" />
+    <rect x="126" y="194" width="346" height="32" rx="8" fill="#0b110e" stroke="#22c55e" stroke-opacity="0.28" stroke-width="1" />
+    <text x="142" y="214" class="mono" font-size="12.2" font-weight="600" fill="#4ade80">&gt; I don&apos;t just code. I engineer trust.</text>
+    <rect class="cursor-blink" x="434" y="203" width="7" height="14" rx="1.5" fill="#22c55e" />
   </g>
 
   <!-- Right Live Cyber-HUD Telemetry Module -->
