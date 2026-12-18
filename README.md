@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:050807,55:0b2419,100:15803d&amp;height=215&amp;section=header&amp;text=DRAGO%20SAMUEL%20JARED&amp;fontSize=38&amp;fontColor=f3f7f4&amp;fontAlignY=37&amp;desc=Software%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Sammiepro&amp;descSize=15&amp;descAlignY=58&amp;animation=fadeIn" alt="Drago Samuel Jared — Software Engineer & Full-Stack Developer" />
+  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/">
+    <img src="./assets/hero-cyber-hud.svg" alt="Drago Samuel Jared — Software Engineer &amp; Full-Stack Developer" width="100%" />
+  </a>
 </p>
 
 <p align="center">
@@ -8,11 +10,6 @@
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1200&amp;color=059669&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=44&amp;lines=I+don%27t+just+code.+I+engineer+trust.;Software+Engineer+%7C+Full-Stack+Developer+%7C+Builder;B.Sc.+Software+Engineering+%40+Bugema+University;Web+Platforms+%C2%B7+Backend+APIs+%C2%B7+Python+%26+Data" />
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1200&amp;color=22C55E&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=44&amp;lines=I+don%27t+just+code.+I+engineer+trust.;Software+Engineer+%7C+Full-Stack+Developer+%7C+Builder;B.Sc.+Software+Engineering+%40+Bugema+University;Web+Platforms+%C2%B7+Backend+APIs+%C2%B7+Python+%26+Data" alt="Drago Samuel Jared — Dynamic Tagline" />
   </picture>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-AVAILABLE_FOR_ROLES_%26_PROJECTS-22C55E?style=flat-square&amp;labelColor=0B110E" alt="Available for Software Engineering Roles and Projects" />
-  <img src="https://img.shields.io/badge/BASE-KAMPALA%2C_UGANDA-0B110E?style=flat-square&amp;labelColor=15803D" alt="Kampala, Uganda" />
 </p>
 
 <p align="center">
@@ -33,33 +30,25 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="" width="100%" />
+</p>
 
 ## `01` // ABOUT
 
-> **I don't just code. I engineer trust.**
+<p align="center">
+  <img src="./assets/terminal-profile.svg" alt="drago@sammiepro terminal profile.json and At a Glance HUD" width="100%" />
+</p>
 
 B.Sc. Software Engineering candidate at **Bugema University** crafting fast, accessible web applications, reliable **Node.js** and **PHP/MySQL** backend architectures, and practical **Python** data workflows from concept to live deployment.
-
-```jsonc
-// drago@sammiepro:~$ cat profile.json
-{
-  "name": "Drago Samuel Jared",
-  "handle": "Sammiepro",
-  "role": "Software Engineer & Full-Stack Web Developer",
-  "education": "B.Sc. Software Engineering @ Bugema University",
-  "location": "Kampala, Uganda (EAT)",
-  "focus": ["Full-Stack Engineering", "UI/UX Design", "Backend APIs", "Python & Data"],
-  "portfolio": "https://drago-samuel-portfolio.dragosamuel443.workers.dev/",
-  "availability": true
-}
-```
 
 | Full-Stack Engineer | UI/UX Designer | Software Engineering | Python & Data |
 | :---: | :---: | :---: | :---: |
 | Responsive frontends, REST APIs, and relational/NoSQL backends. | High-contrast design systems, wireframing, and micro-interactions. | Clean architecture, WCAG accessibility, and performance craft. | Automated Pandas cleaning, analysis, and lightweight Flask tools. |
 
----
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="" width="100%" />
+</p>
 
 ## `02` // TECHNICAL SKILLS & TOOLKIT
 
@@ -125,13 +114,18 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
   </tr>
 </table>
 
----
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="" width="100%" />
+</p>
 
 ## `03` // SELECTED PROJECTS
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/">
+        <img src="./assets/project-gx-studio.svg" alt="GX Portfolio and Interactive Studio Preview" width="100%" />
+      </a>
       <h3><a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/">01 · GX Portfolio &amp; Interactive Studio</a></h3>
       <p>Zero-dependency Cyber-HUD engineering portfolio featuring an Opera GX Web Audio synth engine (&lt;7 KB), fluid cursor trail, 3D holographic globe, <code>Ctrl+K</code> palette, interactive CLI, and offline PWA caching (-95% media payload).</p>
       <p><code>HTML5</code> <code>CSS3</code> <code>Vanilla JS</code> <code>Canvas 2D</code> <code>Web Audio API</code> <code>PWA</code></p>
@@ -141,6 +135,9 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
       </p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://dragosamuel.github.io/lg/">
+        <img src="./assets/project-lg-choir.svg" alt="LG SDA Choir Web Platform Preview" width="100%" />
+      </a>
       <h3><a href="https://dragosamuel.github.io/lg/">02 · LG SDA Choir Web Platform</a></h3>
       <p>Responsive organizational web portal built for the LG SDA Choir to centralize sacred music sharing, upcoming worship schedules, and mobile-first community announcements with dual-host high availability.</p>
       <p><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Bootstrap</code> <code>GitHub Pages</code></p>
@@ -152,6 +149,9 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/#projects">
+        <img src="./assets/project-python-suite.svg" alt="Python Data Analysis Suite Analytics Preview" width="100%" />
+      </a>
       <h3><a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/#projects">03 · Python Data Analysis Suite</a></h3>
       <p>Modular Python &amp; Pandas data ingestion, automated missing-value cleaning, correlation analytics, and lightweight Flask visualization pipeline turning raw CSV datasets into clean reports.</p>
       <p><code>Python</code> <code>Pandas</code> <code>Flask</code> <code>Data Visualization</code></p>
@@ -161,6 +161,9 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
       </p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://dragosamuel.github.io/dra/">
+        <img src="./assets/project-web-archive.svg" alt="Responsive Web Lab and Archive Preview" width="100%" />
+      </a>
       <h3><a href="https://dragosamuel.github.io/dra/">04 · Responsive Web Lab &amp; Archive</a></h3>
       <p>Live archive of responsive web builds and front-end interface experiments demonstrating mobile-first fluid grid systems, semantic HTML foundations, and progressive CSS motion.</p>
       <p><code>HTML5</code> <code>CSS3</code> <code>JavaScript</code> <code>Responsive UI</code></p>
@@ -181,9 +184,15 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
 | **BU-ALU Portal** | Responsive community and networking web portal connecting students and alumni. | `HTML5` `CSS3` `JavaScript` | [Code →](https://github.com/Drago-cod/BU-ALU-Portal) |
 | **Student Registration Portal** | Clean student onboarding and registration web interface built for clarity. | `HTML5` `CSS3` | [Code →](https://github.com/Drago-cod/Student-Registration-Portal) |
 
----
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="" width="100%" />
+</p>
 
-## `04` // WORK WITH ME & CREDENTIALS
+## `04` // WORK WITH ME & ENGINEERING PIPELINE
+
+<p align="center">
+  <img src="./assets/delivery-pipeline.svg" alt="4-stage engineering delivery pipeline: Discover and Scope, UI and System Design, Clean Build, Optimize and Ship" width="100%" />
+</p>
 
 | 01 · Full-Stack Web Apps | 02 · Organizational & Business Sites | 03 · Python Automation & Data Tools |
 | :--- | :--- | :--- |
@@ -195,7 +204,9 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
 - **HTML5 & CSS3 Web Standards Certification** — W3Schools *(Semantic Layout & Styling)*
 - **Engineering Notes** ([read on portfolio ↗](https://drago-samuel-portfolio.dragosamuel443.workers.dev/#notes)): *Zero-Dependency Interactive UI (Ctrl+K & CLI)* · *Synthesizing Opera GX Audio with Web Audio API* · *Cutting Portfolio Media Weight by Over 95%*
 
----
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="" width="100%" />
+</p>
 
 ## `05` // GITHUB TELEMETRY
 
@@ -204,14 +215,24 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Drago-cod&amp;show_icons=true&amp;bg_color=0b110e&amp;border_color=1a2e22&amp;border_radius=8&amp;title_color=f3f7f4&amp;text_color=98a89f&amp;icon_color=22c55e&amp;rank_icon=github" />
       <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Drago-cod&amp;show_icons=true&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;border_radius=8&amp;title_color=0b1410&amp;text_color=43544b&amp;icon_color=059669&amp;rank_icon=github" />
-      <img alt="Drago Samuel Jared's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Drago-cod&amp;show_icons=true&amp;bg_color=0b110e&amp;border_color=1a2e22&amp;border_radius=8&amp;title_color=f3f7f4&amp;text_color=98a89f&amp;icon_color=22c55e&amp;rank_icon=github" height="155" />
+      <img alt="Drago Samuel Jared's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Drago-cod&amp;show_icons=true&amp;bg_color=0b110e&amp;border_color=1a2e22&amp;border_radius=8&amp;title_color=f3f7f4&amp;text_color=98a89f&amp;icon_color=22c55e&amp;rank_icon=github" height="160" />
     </picture>
   </a>
   <a href="https://github.com/Drago-cod">
     <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Drago-cod&amp;layout=compact&amp;langs_count=6&amp;bg_color=0b110e&amp;border_color=1a2e22&amp;border_radius=8&amp;title_color=f3f7f4&amp;text_color=98a89f" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Drago-cod&amp;layout=compact&amp;langs_count=6&amp;bg_color=ffffff&amp;border_color=d0d7de&amp;border_radius=8&amp;title_color=0b1410&amp;text_color=43544b" />
+      <img alt="Drago Samuel Jared's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Drago-cod&amp;layout=compact&amp;langs_count=6&amp;bg_color=0b110e&amp;border_color=1a2e22&amp;border_radius=8&amp;title_color=f3f7f4&amp;text_color=98a89f" height="160" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Drago-cod">
+    <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Drago-cod&amp;background=0b110e&amp;border=1a2e22&amp;border_radius=8&amp;ring=22c55e&amp;fire=4ade80&amp;currStreakNum=f3f7f4&amp;sideNums=f3f7f4&amp;currStreakLabel=22c55e&amp;sideLabels=98a89f&amp;dates=64756c&amp;stroke=1a2e22" />
       <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Drago-cod&amp;background=ffffff&amp;border=d0d7de&amp;border_radius=8&amp;ring=059669&amp;fire=059669&amp;currStreakNum=0b1410&amp;sideNums=0b1410&amp;currStreakLabel=059669&amp;sideLabels=43544b&amp;dates=64746b&amp;stroke=d0d7de" />
-      <img alt="Drago Samuel Jared's GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=Drago-cod&amp;background=0b110e&amp;border=1a2e22&amp;border_radius=8&amp;ring=22c55e&amp;fire=4ade80&amp;currStreakNum=f3f7f4&amp;sideNums=f3f7f4&amp;currStreakLabel=22c55e&amp;sideLabels=98a89f&amp;dates=64756c&amp;stroke=1a2e22" height="155" />
+      <img alt="Drago Samuel Jared's GitHub Contribution Streak" src="https://streak-stats.demolab.com?user=Drago-cod&amp;background=0b110e&amp;border=1a2e22&amp;border_radius=8&amp;ring=22c55e&amp;fire=4ade80&amp;currStreakNum=f3f7f4&amp;sideNums=f3f7f4&amp;currStreakLabel=22c55e&amp;sideLabels=98a89f&amp;dates=64756c&amp;stroke=1a2e22" height="165" />
     </picture>
   </a>
 </p>
@@ -226,12 +247,13 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
   </a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/hud-divider.svg" alt="" width="100%" />
+</p>
 
 ## `06` // LET'S CONNECT
 
 <p align="center">
-  <strong>Let's build the next generation of software.</strong><br />
   Open to software engineering roles, full-stack web platform builds, Python tooling, and audacious ideas.<br /><br />
   <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><strong>Portfolio ↗</strong></a> ·
   <a href="mailto:dragosamuel9@gmail.com"><strong>dragosamuel9@gmail.com</strong></a> ·
@@ -243,5 +265,7 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:15803d,45:0b2419,100:050807&amp;height=100&amp;section=footer" alt="Footer" />
+  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/">
+    <img src="./assets/footer-cyber-hud.svg" alt="Let's Build the Next Generation of Software — Drago Samuel Jared" width="100%" />
+  </a>
 </p>
