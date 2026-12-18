@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-labelledby="term-title term-desc">
+  <title id="term-title">Drago Samuel Jared — Interactive Terminal Profile &amp; At a Glance HUD</title>
+  <desc id="term-desc">Split Cyber-HUD visual showing profile.json terminal output alongside education, project counts, and availability status.</desc>
+
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a08" />
+      <stop offset="100%" stop-color="#0b120e" />
+    </linearGradient>
+    <linearGradient id="accentStrip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .sans { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes glowPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .cur { animation: blink 1.1s step-end infinite; }
+    .dot { animation: glowPulse 2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .cur, .dot { animation: none; } }
+  </style>
+
+  <!-- LEFT PANEL: Terminal Card (532px wide) -->
+  <g>
+    <rect x="2" y="2" width="536" height="276" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-opacity="0.32" stroke-width="1.2" />
+    <!-- Terminal Top Bar -->
+    <path d="M 16 2 L 524 2 Q 538 2 538 16 L 538 38 L 2 38 L 2 16 Q 2 2 16 2 Z" fill="#0d1611" />
+    <line x1="2" y1="38" x2="538" y2="38" stroke="#22c55e" stroke-opacity="0.2" stroke-width="1" />
+    <circle cx="22" cy="20" r="5" fill="#f87171" fill-opacity="0.85" />
+    <circle cx="38" cy="20" r="5" fill="#e5a967" fill-opacity="0.85" />
+    <circle cx="54" cy="20" r="5" fill="#22c55e" fill-opacity="0.9" />
+    <text x="270" y="24" text-anchor="middle" class="mono" font-size="11" fill="#98a89f">drago@sammiepro — interactive shell</text>
+
+    <!-- Terminal Body -->
+    <text x="22" y="64" class="mono" font-size="12" font-weight="600" fill="#22c55e">drago@sammiepro:~$</text>
+    <text x="164" y="64" class="mono" font-size="12" fill="#f3f7f4">cat profile.json</text>
+
+    <text x="22" y="90" class="mono" font-size="11.8" fill="#64756c">{</text>
+    <text x="38" y="110" class="mono" font-size="11.8"><tspan fill="#4ade80">&quot;name&quot;</tspan><tspan fill="#64756c">: </tspan><tspan fill="#f3f7f4">&quot;Drago Samuel Jared&quot;</tspan><tspan fill="#64756c">,</tspan></text>
+    <text x="38" y="130" class="mono" font-size="11.8"><tspan fill="#4ade80">&quot;handle&quot;</tspan><tspan fill="#64756c">: </tspan><tspan fill="#e5a967">&quot;Sammiepro&quot;</tspan><tspan fill="#64756c">,</tspan></text>
+    <text x="38" y="150" class="mono" font-size="11.8"><tspan fill="#4ade80">&quot;role&quot;</tspan><tspan fill="#64756c">: </tspan><tspan fill="#f3f7f4">&quot;Full-Stack Software Engineer&quot;</tspan><tspan fill="#64756c">,</tspan></text>
+    <text x="38" y="170" class="mono" font-size="11.8"><tspan fill="#4ade80">&quot;education&quot;</tspan><tspan fill="#64756c">: </tspan><tspan fill="#f3f7f4">&quot;B.Sc. Software Eng @ Bugema Univ&quot;</tspan><tspan fill="#64756c">,</tspan></text>
+    <text x="38" y="190" class="mono" font-size="11.8"><tspan fill="#4ade80">&quot;stack&quot;</tspan><tspan fill="#64756c">: [</tspan><tspan fill="#e5a967">&quot;JS&quot;</tspan><tspan fill="#64756c">, </tspan><tspan fill="#e5a967">&quot;React&quot;</tspan><tspan fill="#64756c">, </tspan><tspan fill="#e5a967">&quot;Node&quot;</tspan><tspan fill="#64756c">, </tspan><tspan fill="#e5a967">&quot;PHP&quot;</tspan><tspan fill="#64756c">, </tspan><tspan fill="#e5a967">&quot;Python&quot;</tspan><tspan fill="#64756c">],</tspan></text>
+    <text x="38" y="210" class="mono" font-size="11.8"><tspan fill="#4ade80">&quot;availability&quot;</tspan><tspan fill="#64756c">: </tspan><tspan fill="#22c55e" font-weight="700">true</tspan></text>
+    <text x="22" y="230" class="mono" font-size="11.8" fill="#64756c">}</text>
+
+    <!-- Active Prompt Line -->
+    <text x="22" y="257" class="mono" font-size="12" font-weight="600" fill="#22c55e">drago@sammiepro:~$</text>
+    <rect class="cur" x="164" y="246" width="8" height="14" rx="1.5" fill="#4ade80" />
+  </g>
+
+  <!-- RIGHT PANEL: At a Glance HUD Card (342px wide) -->
+  <g transform="translate(556, 0)">
+    <rect x="2" y="2" width="340" height="276" rx="14" fill="url(#cardBg)" stroke="#22c55e" stroke-opacity="0.32" stroke-width="1.2" />
+    <rect x="2" y="2" width="340" height="4" rx="2" fill="url(#accentStrip)" />
+
+    <!-- Header -->
+    <text x="22" y="34" class="mono" font-size="11" font-weight="700" fill="#f3f7f4" letter-spacing="1.4">AT A GLANCE</text>
+    <rect x="226" y="18" width="96" height="22" rx="11" fill="#0d1f15" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1" />
+    <circle class="dot" cx="240" cy="29" r="3.5" fill="#22c55e" />
+    <text x="250" y="33" class="mono" font-size="9.5" font-weight="700" fill="#4ade80" letter-spacing="0.8">AVAILABLE</text>
+
+    <!-- Degree Box -->
+    <rect x="20" y="52" width="304" height="48" rx="10" fill="#0d1611" stroke="#22c55e" stroke-opacity="0.2" stroke-width="1" />
+    <text x="34" y="71" class="mono" font-size="9.5" font-weight="600" fill="#4ade80" letter-spacing="1">B.SC. SOFTWARE ENGINEERING</text>
+    <text x="34" y="89" class="sans" font-size="14" font-weight="700" fill="#f3f7f4">Bugema University (BSE)</text>
+
+    <!-- 2x2 Metric Tiles -->
+    <rect x="20" y="112" width="146" height="52" rx="10" fill="#0d1611" stroke="#22c55e" stroke-opacity="0.16" stroke-width="1" />
+    <text x="34" y="138" class="sans" font-size="20" font-weight="700" fill="#4ade80">8+</text>
+    <text x="34" y="155" class="mono" font-size="9.5" fill="#98a89f" letter-spacing="0.9">SHIPPED BUILDS</text>
+
+    <rect x="178" y="112" width="146" height="52" rx="10" fill="#0d1611" stroke="#22c55e" stroke-opacity="0.16" stroke-width="1" />
+    <text x="192" y="138" class="sans" font-size="20" font-weight="700" fill="#e5a967">2</text>
+    <text x="192" y="155" class="mono" font-size="9.5" fill="#98a89f" letter-spacing="0.9">CERTIFICATIONS</text>
+
+    <rect x="20" y="174" width="146" height="52" rx="10" fill="#0d1611" stroke="#22c55e" stroke-opacity="0.16" stroke-width="1" />
+    <text x="34" y="200" class="sans" font-size="20" font-weight="700" fill="#f3f7f4">3</text>
+    <text x="34" y="217" class="mono" font-size="9.5" fill="#98a89f" letter-spacing="0.9">TECH NOTES</text>
+
+    <rect x="178" y="174" width="146" height="52" rx="10" fill="#0d1611" stroke="#22c55e" stroke-opacity="0.16" stroke-width="1" />
+    <text x="192" y="198" class="sans" font-size="15.5" font-weight="700" fill="#22c55e">Full-Stack</text>
+    <text x="192" y="217" class="mono" font-size="9.5" fill="#98a89f" letter-spacing="0.9">CORE DOMAIN</text>
+
+    <!-- Bottom Focus Strip -->
+    <text x="22" y="253" class="mono" font-size="10" fill="#64756c">FOCUS</text>
+    <rect x="74" y="238" width="250" height="22" rx="6" fill="#0d1f15" stroke="#22c55e" stroke-opacity="0.24" stroke-width="1" />
+    <text x="199" y="253" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#f3f7f4">Web Apps · Backend APIs · Python</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0" />
+      <stop offset="22%" stop-color="#22c55e" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="0.95" />
+      <stop offset="78%" stop-color="#22c55e" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0" />
+      <stop offset="50%" stop-color="#4ade80" stop-opacity="1" />
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes travel {
+      0% { transform: translateX(-220px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translateX(920px); opacity: 0; }
+    }
+    .beam { animation: travel 4.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .beam { animation: none; opacity: 0; } }
+  </style>
+  <line x1="20" y1="12" x2="880" y2="12" stroke="url(#divLine)" stroke-width="1.5" />
+  <rect class="beam" x="0" y="10.5" width="160" height="3" rx="1.5" fill="url(#pulseBeam)" />
+  <polygon points="450,5 457,12 450,19 443,12" fill="#050807" stroke="#4ade80" stroke-width="1.6" />
+  <circle cx="450" cy="12" r="2.2" fill="#4ade80" />
+  <circle cx="422" cy="12" r="2" fill="#22c55e" fill-opacity="0.6" />
+  <circle cx="478" cy="12" r="2" fill="#22c55e" fill-opacity="0.6" />
+</svg>
