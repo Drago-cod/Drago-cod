@@ -2,60 +2,67 @@
   <title id="smoke-foot-title">Drago Samuel Jared — Launch Interactive Fluid Portfolio</title>
   <defs>
     <linearGradient id="sfBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#091a12" />
-      <stop offset="50%" stop-color="#060e0a" />
-      <stop offset="100%" stop-color="#040706" />
+      <stop offset="0%" stop-color="#091f14" />
+      <stop offset="50%" stop-color="#06100b" />
+      <stop offset="100%" stop-color="#030605" />
     </linearGradient>
     <radialGradient id="sfPlume" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.46" />
-      <stop offset="45%" stop-color="#22c55e" stop-opacity="0.2" />
-      <stop offset="100%" stop-color="#050807" stop-opacity="0" />
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.56" />
+      <stop offset="42%" stop-color="#22c55e" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#040706" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="sfRib" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#22c55e" stop-opacity="0" />
-      <stop offset="50%" stop-color="#4ade80" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#86efac" stop-opacity="0.82" />
       <stop offset="100%" stop-color="#22c55e" stop-opacity="0" />
     </linearGradient>
     <filter id="sfSmoke" x="-30%" y="-50%" width="160%" height="200%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.016 0.03" numOctaves="3" seed="21" result="sn" />
-      <feDisplacementMap in="SourceGraphic" in2="sn" scale="24" xChannelSelector="R" yChannelSelector="G" result="sw" />
-      <feGaussianBlur in="sw" stdDeviation="12" />
+      <feGaussianBlur stdDeviation="16" />
+    </filter>
+    <filter id="sfRibBlur" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="7" />
     </filter>
     <pattern id="sfGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#22c55e" stroke-opacity="0.06" stroke-width="1" />
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#22c55e" stroke-opacity="0.07" stroke-width="1" />
     </pattern>
     <clipPath id="sfClip">
       <rect x="2" y="2" width="896" height="112" rx="14" />
     </clipPath>
   </defs>
-  <style>
+  <style><![CDATA[
     .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .sans { font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
-    @keyframes fDrift1 { 0%, 100% { transform: translateX(-110px); opacity: 0.5; } 50% { transform: translateX(130px); opacity: 0.92; } }
-    @keyframes fDrift2 { 0%, 100% { transform: translateX(120px); opacity: 0.45; } 50% { transform: translateX(-120px); opacity: 0.85; } }
-    @keyframes fSpark  { 0% { transform: translateY(16px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(-48px); opacity: 0; } }
-    .fd1 { animation: fDrift1 11s ease-in-out infinite; }
-    .fd2 { animation: fDrift2 13s ease-in-out infinite; }
-    .fs1 { animation: fSpark 3.8s ease-out 0.0s infinite; }
-    .fs2 { animation: fSpark 4.4s ease-out 1.4s infinite; }
-    .fs3 { animation: fSpark 4.0s ease-out 2.5s infinite; }
-    @media (prefers-reduced-motion: reduce) { .fd1, .fd2, .fs1, .fs2, .fs3 { animation: none; } }
-  </style>
+    @keyframes fDrift1 { 0%, 100% { transform: translateX(-130px); opacity: 0.6; } 50% { transform: translateX(150px); opacity: 1; } }
+    @keyframes fDrift2 { 0%, 100% { transform: translateX(140px); opacity: 0.55; } 50% { transform: translateX(-140px); opacity: 0.92; } }
+    @keyframes fTrail  { 0% { stroke-dashoffset: 1100; } 100% { stroke-dashoffset: 0; } }
+    @keyframes fSpark  { 0% { transform: translateY(16px); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(-54px); opacity: 0; } }
+    .fd1 { animation: fDrift1 10s ease-in-out infinite; }
+    .fd2 { animation: fDrift2 12s ease-in-out infinite; }
+    .ft  { stroke-dasharray: 340 760; animation: fTrail 6s linear infinite; }
+    .fs1 { animation: fSpark 3.6s ease-out 0.0s infinite; }
+    .fs2 { animation: fSpark 4.2s ease-out 1.2s infinite; }
+    .fs3 { animation: fSpark 3.9s ease-out 2.3s infinite; }
+    .fs4 { animation: fSpark 4.5s ease-out 0.6s infinite; }
+    @media (prefers-reduced-motion: reduce) { .fd1, .fd2, .ft, .fs1, .fs2, .fs3, .fs4 { animation: none; } }
+  ]]></style>
 
   <g clip-path="url(#sfClip)">
     <rect x="2" y="2" width="896" height="112" fill="url(#sfBg)" />
     <rect x="2" y="2" width="896" height="112" fill="url(#sfGrid)" />
     <g filter="url(#sfSmoke)">
-      <ellipse class="fd1" cx="300" cy="64" rx="220" ry="62" fill="url(#sfPlume)" />
-      <ellipse class="fd2" cx="620" cy="56" rx="210" ry="58" fill="url(#sfPlume)" />
-      <path class="fd1" d="M -40 84 Q 240 24 460 76 T 940 58" fill="none" stroke="url(#sfRib)" stroke-width="18" stroke-linecap="round" />
+      <ellipse class="fd1" cx="290" cy="66" rx="235" ry="66" fill="url(#sfPlume)" />
+      <ellipse class="fd2" cx="620" cy="54" rx="225" ry="62" fill="url(#sfPlume)" />
     </g>
-    <circle class="fs1" cx="210" cy="90" r="2.3" fill="#4ade80" />
-    <circle class="fs2" cx="465" cy="96" r="2.0" fill="#a7f3d0" />
-    <circle class="fs3" cx="715" cy="88" r="2.4" fill="#22c55e" />
+    <g filter="url(#sfRibBlur)">
+      <path class="ft" d="M -40 88 Q 240 16 460 76 T 940 52" fill="none" stroke="url(#sfRib)" stroke-width="18" stroke-linecap="round" />
+    </g>
+    <circle class="fs1" cx="180" cy="92" r="2.5" fill="#4ade80" />
+    <circle class="fs2" cx="385" cy="96" r="2.2" fill="#a7f3d0" />
+    <circle class="fs3" cx="595" cy="90" r="2.6" fill="#22c55e" />
+    <circle class="fs4" cx="760" cy="94" r="2.1" fill="#86efac" />
   </g>
 
-  <rect x="2" y="2" width="896" height="112" rx="14" fill="none" stroke="#22c55e" stroke-opacity="0.34" stroke-width="1.2" />
+  <rect x="2" y="2" width="896" height="112" rx="14" fill="none" stroke="#22c55e" stroke-opacity="0.38" stroke-width="1.2" />
   <g stroke="#4ade80" stroke-width="1.8" fill="none" stroke-linecap="round">
     <path d="M 16 26 L 16 14 L 28 14" />
     <path d="M 872 14 L 884 14 L 884 26" />
@@ -63,6 +70,6 @@
     <path d="M 872 102 L 884 102 L 884 90" />
   </g>
   <text x="450" y="46" text-anchor="middle" class="sans" font-size="19.5" font-weight="700" fill="#f3f7f4" letter-spacing="1.2">LET&apos;S BUILD THE NEXT GENERATION OF <tspan fill="#4ade80">SOFTWARE.</tspan></text>
-  <text x="450" y="72" text-anchor="middle" class="mono" font-size="11" fill="#c7d6cd" letter-spacing="0.9">EXPERIENCE THE LIVE WEBGL FLUID CURSOR &amp; 3D GLOBE ON MY PORTFOLIO ↗</text>
-  <text x="450" y="94" text-anchor="middle" class="mono" font-size="10" fill="#64756c" letter-spacing="1.1">DRAGO SAMUEL JARED (SAMMIEPRO) // KAMPALA, UGANDA · EAT // 2026</text>
+  <text x="450" y="72" text-anchor="middle" class="mono" font-size="11" fill="#d4e3da" letter-spacing="0.9">EXPERIENCE THE LIVE WEBGL FLUID CURSOR &amp; 3D GLOBE ON MY PORTFOLIO ↗</text>
+  <text x="450" y="94" text-anchor="middle" class="mono" font-size="10" fill="#98a89f" letter-spacing="1.1">DRAGO SAMUEL JARED (SAMMIEPRO) // KAMPALA, UGANDA · EAT // 2026</text>
 </svg>
