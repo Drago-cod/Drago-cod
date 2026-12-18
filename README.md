@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><img src="./assets/hero-smoke-hud.svg" alt="Drago Samuel Jared — Cyber-HUD Emerald Plasma Smoke Header" width="100%" /></a>
+  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=blur&amp;color=0:15803d%2C50:22c55e%2C100:4ade80&amp;height=215&amp;section=header&amp;text=DRAGO%20SAMUEL%20JARED&amp;fontSize=38&amp;fontColor=f3f7f4&amp;fontAlignY=42&amp;desc=Software%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Sammiepro&amp;descSize=15&amp;descAlignY=66&amp;animation=fadeIn" /><source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=blur&amp;color=0:059669%2C50:10b981%2C100:34d399&amp;height=215&amp;section=header&amp;text=DRAGO%20SAMUEL%20JARED&amp;fontSize=38&amp;fontColor=0b1410&amp;fontAlignY=42&amp;desc=Software%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Sammiepro&amp;descSize=15&amp;descAlignY=66&amp;animation=fadeIn" /><img src="https://capsule-render.vercel.app/api?type=blur&amp;color=0:15803d,50:22c55e,100:4ade80&amp;height=215&amp;section=header&amp;text=DRAGO%20SAMUEL%20JARED&amp;fontSize=38&amp;fontColor=f3f7f4&amp;fontAlignY=42&amp;desc=Software%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Sammiepro&amp;descSize=15&amp;descAlignY=66&amp;animation=fadeIn" alt="Drago Samuel Jared — Software Engineer &amp; Full-Stack Developer" width="100%" /></picture></a>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><img src="https://img.shields.io/badge/Live_Portfolio-22C55E?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=050807" alt="Live Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/drago-samuel-4150a8237/"><img src="https://img.shields.io/badge/LinkedIn-0B110E?style=for-the-badge&amp;logoColor=22C55E" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/drago-samuel-4150a8237/"><img src="https://img.shields.io/badge/LinkedIn-0B110E?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzIyQzU1RSI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N1oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="mailto:dragosamuel9@gmail.com"><img src="https://img.shields.io/badge/Email-0B110E?style=for-the-badge&amp;logo=gmail&amp;logoColor=22C55E" alt="Email" /></a>
   <a href="https://wa.me/256761365727"><img src="https://img.shields.io/badge/WhatsApp-0B110E?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=22C55E" alt="WhatsApp" /></a>
   <a href="https://www.instagram.com/dragosamueljared/"><img src="https://img.shields.io/badge/Instagram-0B110E?style=for-the-badge&amp;logo=instagram&amp;logoColor=22C55E" alt="Instagram" /></a>
@@ -240,16 +240,20 @@
 
 <p align="center">
   <strong>Let's build the next generation of software.</strong><br />
-  Open to software engineering roles, full-stack web platform builds, Python tooling, and audacious ideas.<br /><br />
-  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><strong>Portfolio ↗</strong></a> ·
-  <a href="mailto:dragosamuel9@gmail.com"><strong>dragosamuel9@gmail.com</strong></a> ·
-  <a href="https://wa.me/256761365727"><strong>WhatsApp</strong></a> ·
-  <a href="https://www.linkedin.com/in/drago-samuel-4150a8237/"><strong>LinkedIn</strong></a> ·
-  <a href="https://github.com/Drago-cod"><strong>GitHub (@Drago-cod)</strong></a> ·
-  <a href="https://github.com/dragosamuel"><strong>GitHub (@dragosamuel)</strong></a> ·
-  <a href="https://www.instagram.com/dragosamueljared/"><strong>Instagram</strong></a>
+  Open to software engineering roles, full-stack web platform builds, Python tooling, and audacious ideas.
 </p>
 
 <p align="center">
-  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><img src="./assets/footer-smoke-hud.svg" alt="Let's Build the Next Generation of Software — Launch Interactive Fluid Portfolio" width="100%" /></a>
+  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><img src="https://img.shields.io/badge/Live_Portfolio-22C55E?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=050807" alt="Live Portfolio" /></a>
+  <a href="mailto:dragosamuel9@gmail.com"><img src="https://img.shields.io/badge/Email-0B110E?style=for-the-badge&amp;logo=gmail&amp;logoColor=22C55E" alt="Email" /></a>
+  <a href="https://wa.me/256761365727"><img src="https://img.shields.io/badge/WhatsApp-0B110E?style=for-the-badge&amp;logo=whatsapp&amp;logoColor=22C55E" alt="WhatsApp" /></a>
+  <a href="https://www.linkedin.com/in/drago-samuel-4150a8237/"><img src="https://img.shields.io/badge/LinkedIn-0B110E?style=for-the-badge&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzIyQzU1RSI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N1oiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <br />
+  <a href="https://github.com/Drago-cod"><img src="https://img.shields.io/badge/%40Drago--cod-0B110E?style=for-the-badge&amp;logo=github&amp;logoColor=22C55E" alt="GitHub @Drago-cod" /></a>
+  <a href="https://github.com/dragosamuel"><img src="https://img.shields.io/badge/%40dragosamuel-0B110E?style=for-the-badge&amp;logo=github&amp;logoColor=22C55E" alt="GitHub @dragosamuel" /></a>
+  <a href="https://www.instagram.com/dragosamueljared/"><img src="https://img.shields.io/badge/Instagram-0B110E?style=for-the-badge&amp;logo=instagram&amp;logoColor=22C55E" alt="Instagram" /></a>
+</p>
+
+<p align="center">
+  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:050807,50:0d3522,100:22c55e&amp;height=120&amp;section=footer&amp;text=LET%27S%20BUILD%20THE%20NEXT%20GENERATION%20OF%20SOFTWARE&amp;fontSize=16&amp;fontColor=f3f7f4&amp;fontAlignY=72&amp;animation=fadeIn" alt="Let's Build the Next Generation of Software — Drago Samuel Jared" width="100%" /></a>
 </p>
