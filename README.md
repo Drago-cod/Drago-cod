@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:050807,55:0b2419,100:15803d&amp;height=220&amp;section=header&amp;text=DRAGO%20SAMUEL%20JARED&amp;fontSize=38&amp;fontColor=f3f7f4&amp;fontAlignY=37&amp;desc=Software%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Sammiepro&amp;descSize=15&amp;descAlignY=58&amp;animation=fadeIn" alt="Drago Samuel Jared — Software Engineer &amp; Full-Stack Developer" width="100%" /></a>
+  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><img src="./assets/hero-smoke-hud.svg" alt="Drago Samuel Jared — Cyber-HUD Emerald Plasma Smoke Header" width="100%" /></a>
 </p>
 
 <p align="center">
@@ -251,5 +251,5 @@
 </p>
 
 <p align="center">
-  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:15803d,45:0b2419,100:050807&amp;height=105&amp;section=footer" alt="Footer" width="100%" /></a>
+  <a href="https://drago-samuel-portfolio.dragosamuel443.workers.dev/"><img src="./assets/footer-smoke-hud.svg" alt="Let's Build the Next Generation of Software — Launch Interactive Fluid Portfolio" width="100%" /></a>
 </p>
