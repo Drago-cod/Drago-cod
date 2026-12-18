@@ -199,7 +199,6 @@ B.Sc. Software Engineering candidate at **Bugema University** crafting fast, acc
 | Responsive frontends, clean Node.js / PHP APIs, input validation, and structured MySQL or MongoDB schemas. | High-trust, fast-loading sites for institutions, ministries, and businesses with mobile-first UI/UX and SEO structure. | Clean Python & Pandas scripts for spreadsheet automation, statistical summaries, and lightweight Flask dashboards. |
 
 **Credentials & Technical Writing**
-
 - **B.Sc. Software Engineering** — Bugema University · Kampala, Uganda *(In Progress)*
 - **Python Programming Certification** — Udemy *(Scripting & Data Tooling)*
 - **HTML5 & CSS3 Web Standards Certification** — W3Schools *(Semantic Layout & Styling)*
